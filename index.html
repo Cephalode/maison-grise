@@ -190,7 +190,10 @@
 
     .product-img {
       width: 100%;
+      height: auto;
       aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: var(--color-bg-soft);
     }
 
     .product-body {
@@ -217,79 +220,6 @@
       font-size: 1.1rem;
       color: var(--color-copper);
       font-weight: 500;
-    }
-
-    /* Product placeholder images — cool silver tones */
-    .pi-vase {
-      background:
-        linear-gradient(170deg, #c5c5c5 0%, #b8b8b8 40%, #aaaaaa 100%);
-    }
-    .pi-vase::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(ellipse 30% 50% at 55% 60%, rgba(138,155,174,0.3) 0%, transparent 70%);
-    }
-
-    .pi-candle {
-      background:
-        linear-gradient(155deg, #d0d0d0 0%, #c5c5c5 50%, #bababa 100%);
-    }
-    .pi-candle::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at 50% 35%, rgba(160,170,185,0.35) 0%, transparent 50%);
-    }
-
-    .pi-journal {
-      background:
-        linear-gradient(160deg, #a8a8a8 0%, #999999 50%, #8a8a8a 100%);
-    }
-    .pi-journal::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(180deg, transparent 40%, rgba(90,106,122,0.15) 100%);
-    }
-
-    .pi-honey {
-      background:
-        linear-gradient(145deg, #b8bfc7 0%, #a8b0b8 50%, #98a0a8 100%);
-    }
-    .pi-honey::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(ellipse 50% 40% at 50% 55%, rgba(107,123,141,0.2) 0%, transparent 70%);
-    }
-
-    .pi-linen {
-      background:
-        linear-gradient(135deg, #b5b5b5 0%, #a8a8a8 50%, #9b9b9b 100%);
-    }
-    .pi-linen::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(45deg, transparent 30%, rgba(138,155,174,0.15) 50%, transparent 70%);
-    }
-
-    .pi-kettle {
-      background:
-        linear-gradient(165deg, #8a9bae 0%, #7a8b9e 50%, #6a7b8e 100%);
-    }
-    .pi-kettle::after {
-      content: '';
-      display: block;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at 45% 50%, rgba(90,106,122,0.2) 0%, transparent 55%);
     }
 
     /* ── Testimonial ── */
@@ -458,7 +388,7 @@
       <div class="products-grid">
 
         <article class="product-card">
-          <div class="product-img pi-vase"></div>
+          <img class="product-img" src="assets/products/vase.png" alt="Matte sage-gray stoneware vase on a pale tabletop" width="1448" height="1086" loading="lazy">
           <div class="product-body">
             <h3 class="product-name">Hand-Thrown Ceramic Vase</h3>
             <p class="product-desc">Wheel-formed stoneware with a matte sage glaze. Each piece varies slightly — by design.</p>
@@ -467,47 +397,47 @@
         </article>
 
         <article class="product-card">
-          <div class="product-img pi-candle"></div>
+          <img class="product-img" src="assets/products/candles.png" alt="Three neutral ceramic candle vessels" width="1448" height="1086" loading="lazy">
           <div class="product-body">
             <h3 class="product-name">Botanical Soy Candle Set</h3>
-            <p class="product-desc">Three hand-poured candles — cedar, bergamot, and wild fig. Cotton wicks, 40-hour burn.</p>
+            <p class="product-desc">Three ceramic-vessel candles in cedar, bergamot, and wild fig. Hand-poured for a gentle glow.</p>
             <p class="product-price">$42</p>
           </div>
         </article>
 
         <article class="product-card">
-          <div class="product-img pi-journal"></div>
+          <img class="product-img" src="assets/products/tray.png" alt="Oval walnut tray with a raised rim" width="1448" height="1086" loading="lazy">
           <div class="product-body">
-            <h3 class="product-name">Artisan Leather Journal</h3>
-            <p class="product-desc">Vegetable-tanned leather cover with hand-sewn binding. 180 pages of cream cotton paper.</p>
+            <h3 class="product-name">Walnut Decorative Tray</h3>
+            <p class="product-desc">Solid walnut with a gently raised rim. A quiet home for candles, keepsakes, and everyday essentials.</p>
             <p class="product-price">$55</p>
           </div>
         </article>
 
         <article class="product-card">
-          <div class="product-img pi-honey"></div>
+          <img class="product-img" src="assets/products/cushion.png" alt="Oatmeal linen cushion with a charcoal stripe" width="1448" height="1086" loading="lazy">
           <div class="product-body">
-            <h3 class="product-name">Wild-Harvested Honey Collection</h3>
-            <p class="product-desc">Three single-origin varietals from small apiaries. Raw, unfiltered, extraordinary.</p>
-            <p class="product-price">$38</p>
+            <h3 class="product-name">Woven Linen Cushion</h3>
+            <p class="product-desc">Oatmeal linen with a charcoal stripe and a soft, generous fill. A little texture for your favourite corner.</p>
+            <p class="product-price">$48</p>
           </div>
         </article>
 
         <article class="product-card">
-          <div class="product-img pi-linen"></div>
+          <img class="product-img" src="assets/products/throw.png" alt="Folded dove-gray linen throw with fringed edges" width="1448" height="1086" loading="lazy">
           <div class="product-body">
             <h3 class="product-name">Hand-Woven Linen Throw</h3>
-            <p class="product-desc">Naturally dyed linen on a floor loom. Generous size, softer with every wash.</p>
+            <p class="product-desc">Dove-gray linen with a soft woven texture and fringed edges. Made for layering over a sofa or bed.</p>
             <p class="product-price">$95</p>
           </div>
         </article>
 
         <article class="product-card">
-          <div class="product-img pi-kettle"></div>
+          <img class="product-img" src="assets/products/lamp.png" alt="Gray ceramic table lamp with an ivory linen shade" width="1448" height="1086" loading="lazy">
           <div class="product-body">
-            <h3 class="product-name">Copper Pour-Over Kettle</h3>
-            <p class="product-desc">Hand-hammered copper with a walnut handle. Gooseneck spout for precise pouring.</p>
-            <p class="product-price">$82</p>
+            <h3 class="product-name">Ceramic Table Lamp</h3>
+            <p class="product-desc">A sculptural stoneware base with an ivory linen shade. Soft light for slow evenings at home.</p>
+            <p class="product-price">$125</p>
           </div>
         </article>
 
